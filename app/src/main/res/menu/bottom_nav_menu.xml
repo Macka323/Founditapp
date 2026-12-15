@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/twotone_home_24"
+        android:title="@string/nav_home" />
+    <item
+        android:id="@+id/nav_found"
+        android:icon="@drawable/twotone_check_circle_24"
+        android:title="@string/nav_found" />
+    <item
+        android:id="@+id/nav_lost"
+        android:icon="@drawable/twotone_wrong_location_24"
+        android:title="@string/nav_lost" />
+    <item
+        android:id="@+id/nav_search"
+        android:icon="@drawable/twotone_search_24"
+        android:title="@string/nav_search" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/twotone_person_24"
+        android:title="@string/nav_profile" />
+</menu>

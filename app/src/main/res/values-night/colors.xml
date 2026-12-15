@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand & Legacy Tokens (adapted for dark surfaces; on_primary stays white for crisp button icons) -->
+    <color name="brand_primary">#FF5C6BC0</color>
+    <color name="brand_primary_variant">#FF3F51B5</color>
+    <color name="brand_accent">#FF64B5F6</color>
+    <color name="brand_accent_variant">#FF42A5F5</color>
+    <color name="on_primary">#FFFFFFFF</color>
+
+    <color name="purple_200">#FF64B5F6</color>
+    <color name="purple_500">#FF5C6BC0</color>
+    <color name="purple_700">#FF3F51B5</color>
+    <color name="teal_200">#FF64B5F6</color>
+    <color name="teal_700">#FF42A5F5</color>
+
+    <!-- Surfaces & Backgrounds -->
+    <color name="app_background">#FF121318</color>
+    <color name="surface_card">#FF1E2028</color>
+    <color name="surface_dialog">#FF222530</color>
+    <color name="surface_nav">#FF1A1C24</color>
+    <color name="surface_toolbar">#FF1A1C24</color>
+    <color name="on_toolbar">#FFF1F3F9</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFF1F3F9</color>
+    <color name="text_secondary">#FFB8BECA</color>
+    <color name="text_muted">#FF9AA3B2</color>
+    <color name="text_hint">#FF8B94A5</color>
+    <color name="text_body">#FFD5DAE4</color>
+
+    <!-- Dividers & Icons -->
+    <color name="divider_color">#FF2E3240</color>
+    <color name="nav_divider_color">#FF2E3240</color>
+    <color name="icon_muted">#FF9AA3B2</color>
+
+    <!-- Pills & Buttons -->
+    <color name="pill_selected_bg">#FF263B59</color>
+    <color name="pill_unselected_bg">#FF2A2D38</color>
+    <color name="button_secondary_bg">#FF2A2D38</color>
+
+    <!-- Status Badges & Errors -->
+    <color name="badge_found_bg">#FF1B3A24</color>
+    <color name="badge_found_text">#FF81C784</color>
+    <color name="badge_lost_bg">#FF3E1F23</color>
+    <color name="badge_lost_text">#FFEF9A9A</color>
+    <color name="error_text">#FFEF9A9A</color>
+
+    <!-- Bottom Navigation -->
+    <color name="nav_item_selected">#FF8C9EFF</color>
+    <color name="nav_item_unselected">#FF9AA3B2</color>
+
+    <!-- Map -->
+    <color name="map_circle_stroke">#FF64B5F6</color>
+    <color name="map_circle_fill">#3364B5F6</color>
+    <color name="map_placeholder_bg">#FF2A2D38</color>
+</resources>
